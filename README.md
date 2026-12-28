@@ -1,0 +1,1 @@
+Postgres psql script run over a Unix socket to detect unindexed pcap flow columns, atomically staging diagnostics and failing via stderr.
